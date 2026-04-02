@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+*{
+    background-color: black;
+}
+
+input::placeholder{
+    color: white;
+    padding-left: 2px;
+    
+}
+input{
+    background:  #444649;
+    border-radius: 5px;
+    color: white;
+    padding: 2px;
+}
